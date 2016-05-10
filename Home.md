@@ -11,19 +11,17 @@ Welcome to the DataBaseDemo1 wiki!
 * Peiran Wang
 * Xingjian ZHANG
 
-[[List of select function| Selected Functions]]
-
-[[Personas| PersonasGroup]]
-
-[[Interview Questions|Final Interview Questions]]
-
-[[??Interview Questions with Answers|   ]]
-
-[[Initial Set of Use Case| Use Cases  ]]
+[[Project Description| Project introduction]]
 
 [[PLEASE FILL Outline of the Strategy|  Outline of the Strategy    ]]
 
-[[Glossary|glossary]]
+[[List of Task Distribution| Selected Functions]]
+
+[[UI design| UI Design details]]
+
+[[ENCS Sever|Final Interview Questions]]
+
+[[Initial Set of Use Case| Use Cases  ]]
 
 [[Interests and Skills for Task Allocation|task-allocation-matrix]]
 
@@ -33,4 +31,4 @@ Welcome to the DataBaseDemo1 wiki!
 
 [[Role and Responsibilities|Responsibilities Table]]
 
-[[Details of Contributions (Please update your own)|Details of Contributions on Deliverable #1]]
+[[Details of Contributions|]]
