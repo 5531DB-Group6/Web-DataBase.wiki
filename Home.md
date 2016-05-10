@@ -19,7 +19,7 @@ Welcome to the DataBaseDemo1 wiki!
 
 [[UI design| UI Design details]]
 
-[[ENCS Sever|Final Interview Questions]]
+[[ENCS Sever|Details of Sever]]
 
 [[Initial Set of Use Case| Use Cases  ]]
 
@@ -29,6 +29,4 @@ Welcome to the DataBaseDemo1 wiki!
 
 [[Weekly Minutes|weekly-minutes]]
 
-[[Role and Responsibilities|Responsibilities Table]]
-
-[[Details of Contributions|]]
+[[Details of Contributions|Details of Contributions]]
