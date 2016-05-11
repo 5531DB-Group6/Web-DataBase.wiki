@@ -3,6 +3,7 @@ Welcome to the DataBaseDemo1 wiki!
 #### Course: COMP 5531
 ####  Summer 2016
 #### Course website:  https://confsys.encs.concordia.ca/CrsMgr/
+#### Lab website:http://confsys1.encs.concordia.ca/comp5531labs/
 ##### Group 6
 #### Team members names
 * Yuanwen Qi
