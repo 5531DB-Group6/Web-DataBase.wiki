@@ -1,4 +1,4 @@
-## Weekly Shedule
+## Weekly Schedule
 #### Week 1 (2016/05/01 - 2016/05/07)
 ###### Minutes
 Discussed and selected:
