@@ -27,6 +27,6 @@ Welcome to the DataBaseDemo1 wiki!
 
 [[Meeting Minutes|Meeting Minutes]]
 
-[[Weekly Minutes|weekly-minutes]]
+[[Weekly Minutes|Weekly Schedule]]
 
 [[Details of Contributions|Details of Contributions]]
