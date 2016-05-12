@@ -17,6 +17,8 @@ Welcome to the DataBaseDemo1 wiki!
 
 [[PLEASE FILL Outline of the Strategy|  Outline of the Strategy    ]]
 
+[[Weekly Minutes|Weekly Schedule]]
+
 [[List of Task Distribution| Selected Functions]]
 
 [[UI design| UI Design details]]
@@ -29,6 +31,6 @@ Welcome to the DataBaseDemo1 wiki!
 
 [[Meeting Minutes|Meeting Minutes]]
 
-[[Weekly Minutes|Weekly Schedule]]
+
 
 [[Details of Contributions|Details of Contributions]]
