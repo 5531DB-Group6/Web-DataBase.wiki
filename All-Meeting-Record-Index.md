@@ -1,6 +1,6 @@
 |Meeting Record Index|  Time  |  Link  |
 |---|---|--------|
-|1st| 2016-05-17 14:30-16:00       |[Meeting 1|Meeting Record 1]   |
+|1st| 2016-05-17 14:30-16:00       |[Meeting1|Meeting Record 1]   |
 |2nd|       |    |
 |3rd|  |    |
 |4th| |    |
