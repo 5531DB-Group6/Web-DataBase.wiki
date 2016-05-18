@@ -25,7 +25,7 @@ Discussed and selected:
 Discussed and selected:
 * wamp server installation and testing
 * project requirements discussion
-* D/R relation diagram
+* E/R relation diagram
 * use HTML or Javascript to make User Interface
 * next meeting
 
