@@ -21,8 +21,11 @@ Discussed and selected:
 
 #### Week 3 (2016/05/15 - 2016//05/21)
 ###### Minutes
-
-* 
+Discussed and selected:
+* wamp installation and 
+* GitHub for code and wiki hosting
+* MySQL, PHP, Apache as implementation languages
+* HTML, IIS, CCS, Javascript
 
 ###### Sprint Goals
 * 
