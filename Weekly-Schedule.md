@@ -12,24 +12,26 @@ Discussed and selected:
 
 #### Week 2 (2016/05/08 - 2016/05/14)
 ###### Minutes
-
+Discussed and selected:
+* select group leader 
+* discussed meeting schedule
 
 ###### Sprint Goals
-* 
-* 
+* download wamp server and properly install it as well as PHP,MySQL,Apache
 
 
 #### Week 3 (2016/05/15 - 2016//05/21)
 ###### Minutes
 Discussed and selected:
-* wamp installation and 
-* GitHub for code and wiki hosting
-* MySQL, PHP, Apache as implementation languages
-* HTML, IIS, CCS, Javascript
+* wamp server installation and testing
+* project requirements discussion
+* D/R relation diagram
+* use HTML or Javascript to make User Interface
+* next meeting
 
 ###### Sprint Goals
-* 
-*
+* read and understand project requirement 
+* make E/R relation diagram before friday
 
 
 #### Week 4 (2016/05/22 - 2016/05/28)
