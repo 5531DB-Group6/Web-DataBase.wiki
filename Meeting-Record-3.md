@@ -4,7 +4,7 @@
 |Place|      Webster Library LB-353 |   Bool Finished | 
 |Task for Qin:<br>| Tasks:<br>  1 Assingment1-Q1.1, <br> 2 Assingment1-Q1.2, <br> <br>  Note:<br>1 Please update to Google Drive before this Wed night 2 <br> | | 
 |Task for Chao|Tasks:<br> 1 Assingment1-Q1.2 <br> 2 Assingment1-Q1.3 <br>3 Assingment1-Q1.3 <br> <br> Note:<br>1 Please update to Google Drive before this Wed night <br> | | 
-|Task for Peiran|Tasks:<br>  1: SQL codes for Tables structures<br>  <br> Note:<br>1: lease update to Google Drive before this Wed noon <br>  <br>| Finished | 
+|Task for Peiran|Tasks:<br>  1: SQL codes for Tables structures<br>  2 List every items from requirements of Requirments Specification, Main Project Page 2-3 <br> Note:<br>1: lease update to Google Drive before this Thur noon <br>  <br>| Task1: Finished <br>| 
 |Task for Shen：<br>|Tasks:<br> 1: SQL codes for Table | | 
 |Task for Yiguo：| Tasks:<br> 1: SQL codes for Table and insert related value based on Assignment <br>2: ER for warmup project <br> <br> Note:<br>1 Please update to Google Drive before this Wed night<br>2 Print every files on next meeting for reviews <br>| | 
 |Task for Jian：| Tasks:<br> 1: <br> 2:<br> <br>| | 
