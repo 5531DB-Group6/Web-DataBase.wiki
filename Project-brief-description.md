@@ -1,13 +1,13 @@
 ###### Project Description::
 *	1 The POWON system enable members in a privately running community server to share information(text, photos, videos) and manage get-together and keep in touch.
 *	2 It provides services for people sharing interests, activities, and backgrounds among themselves
-###### Member:
+###### Member::
 *	create a proﬁle; create one or more groups, each being made up of a list of other members with whom to share contents; and to view and add comments and contents (if enabled by the owner of the group) 
 *	allows members to interact among each other via e-mail and ’simulated’ instant messaging 
 *	allows members to create groups that share common interests or aﬃliations and hold on-line discussions.
 
-###### Requirments Specification:
-###### Members:
+###### Requirments Specification::
+###### Members::
 *	POWON ID, password, other personal information such as address, external email address, DOB, date of joining POWON (anniversary date), record of membership fees
 paid(date, amount). Etc.
 *	Members have family, friends and colleagues, privilege and status.
