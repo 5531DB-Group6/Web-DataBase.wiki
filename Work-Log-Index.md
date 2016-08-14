@@ -1,5 +1,5 @@
-|Work Log Index|  Time  |  Link  |
-|---|---|--------|
+|Work Log Index |  Link  |
+|---|---------|
 |1st|[[Meeting1|Meeting Record 1]]   |
 |2nd|   [[Meeting2|Meeting Memo 2(May.27)]]  |
 |3rd|      |
