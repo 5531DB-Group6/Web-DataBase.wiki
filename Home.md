@@ -21,7 +21,7 @@ Welcome to the DataBaseDemo1 wiki!
 
 [[UI design| UI design]]
 
-[[ENCS Sever|ENCS Sever]]
+[[ENCS Server|ENCS Server]]
 
 [[Meeting Minutes (Work Log)|Meeting memo and Work Log Index]]
 
