@@ -1,7 +1,7 @@
 |Work Log Index |  Topic|Link  |
 |---|-----|----|
-|1st|  Tools Decision   |[[Meeting1|Meeting Memo 1 May17]]   |
-|2nd| Project description <br>URL link sare|[[Meeting2|Meeting Memo 2(May.27)]]  |
+|1st|  Tools Decision:WAMP and lecture review  |[[Meeting1|Meeting Memo 1 May17]]   |
+|2nd|  Tools Decision/Project description <br>URL link sare|[[Meeting2|Meeting Memo 2(May.27)]]  |
 |3rd| Project design and rational explanations| [[Meeting3|Meeting Memo3 June08]]     |
 |4th|  Limitation Analysis| [[Meeting4|Meeting Memo 4 (June 17)]]  |
 |5th|  Application supported|[[Meeting5|Meeting Memo5 June29]]   |
