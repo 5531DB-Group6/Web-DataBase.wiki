@@ -1,16 +1,15 @@
-|Meeting Record 3|    |     | 
-|---|---|---|
-|Time|       2016-06-27, 14:30 --16:00  |  | 
-|Place|      Webster Library LB-353 |   Bool Finished | 
-|Task for Qin:<br>| Tasks:<br>  1 Assingment1-Q1.1, <br> 2 Assingment1-Q1.2, <br> <br>  Note:<br>1 Please update to Google Drive before this Wed night 2 <br> | | 
-|Task for Chao|Tasks:<br> 1 Assingment1-Q1.2 <br> 2 Assingment1-Q1.3 <br>3 Assingment1-Q1.3 <br> <br> Note:<br>1 Please update to Google Drive before this Wed night <br> | | 
+|Meeting Record 3|    |     
+|---|---|
+|Time|       2016-06-27, 14:30 --16:00  |  
+|Place|      Webster Library LB-353 |  
+|Task for Qin:<br>| Tasks:<br>  1 Assingment1-Q1.1, <br> 2 Assingment1-Q1.2, <br> <br>  Note:<br>1 Please update to Google Drive before this Wed night 2 <br> |  
+|Task for Chao|Tasks:<br> 1 Assingment1-Q1.2 <br> 2 Assingment1-Q1.3 <br>3 Assingment1-Q1.3 <br> <br> Note:<br>1 Please update to Google Drive before this Wed night <br> | 
 |Task for Peiran|Tasks:<br>  1: SQL codes for Tables structures<br>  2 List every items from requirements of Requirments Specification, Main Project Page 2-3 <br> Note:<br>1: lease update to Google Drive before this Thur noon <br>  <br>| Task1: Finished <br>| 
-|Task for Shen：<br>|Tasks:<br> 1: Brief list the needs for Implementation Details: Functions and Reports of Main function, Main Project Page 3-Page 4 | | 
-|Task for Yiguo：| Tasks:<br> 1: SQL codes for Table and insert related value based on Assignment <br>2 The tasks and suggested protocol of Main Project, Page5-page6, <br>3 ER for warmup project <br> <br> Note:<br>1 Please update to Google Drive before this Wed night<br>2 Print every files on next meeting for reviews <br>| | 
-|Task for Jian：| Tasks:<br> 1:List main points of The Porject and Project Description of Main Project, Page1:<br> 2:<br> <br>| | 
-|Next Meeting：|Lib 518, 18:00 PM --- 21:00 PM, <br>| | 
-|Next Meeting Schedule：| 1:Discuss/Review Assignments <br> 2: <br> <br>| | 
-
-|Project design：| 1:POWON social network <br> 2: Refreced by BBS forum and Facebook <br> 3 Design E-R and design different funtions<br> 4 know funcitons related tables and relation 5 Then know homepage and requiemnts| | 
- |rational explanations：| 1:Discuss/Review Assignments <br> 2: <br> <br>| | 
+|Task for Shen：<br>|Tasks:<br> 1: Brief list the needs for Implementation Details: Functions and Reports of Main function, Main Project Page 3-Page 4 |
+|Task for Yiguo：| Tasks:<br> 1: SQL codes for Table and insert related value based on Assignment <br>2 The tasks and suggested protocol of Main Project, Page5-page6, <br>3 ER for warmup project <br> <br> Note:<br>1 Please update to Google Drive before this Wed night<br>2 Print every files on next meeting for reviews <br>| 
+|Task for Jian：| Tasks:<br> 1:List main points of The Porject and Project Description of Main Project, Page1:<br> 2:<br> <br>|
+|Next Meeting：|Lib 518, 18:00 PM --- 21:00 PM, <br>|
+|Next Meeting Schedule：| 1:Discuss/Review Assignments <br> 2: <br> <br>| 
+|Project design：| 1:POWON social network <br> 2: Refreced by BBS forum and Facebook <br> 3 Design E-R and design different funtions<br> 4 know funcitons related tables and relation 5 Then know homepage and requiemnts|
+ |rational explanations：| 1:Discuss/Review Assignments <br> 2: <br> <br>| 
 
