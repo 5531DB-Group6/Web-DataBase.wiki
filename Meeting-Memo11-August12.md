@@ -1,7 +1,7 @@
 |Meeting Record |    |
 |---|---|
-|Time|       2016-08-12, 13:30 --16:30  |
-|Place|      Webster Library LB-351 (Netherlands) |
+|Time|       2016-08-12, 18:00-23:00  |
+|Place|      Hall 7floor|
 |Members Present:|      Yiguo, Yuanwen, YI, Xingjian, Peiran, Chao |
 |Facilitator:|      Yiguo |
 |Recorder:|      YI Yuanwen|
