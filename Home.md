@@ -25,7 +25,7 @@ Welcome to the DataBaseDemo1 wiki!
 
 [[Details of Contributions|Details of Contributions]]
 
-Reference or Reading
+Reference or Reading <br>
 [[PHP|PHP Introduction]]
 [[HTML|PHP Introduction]]
 [[Laravel|PHP Introduction]]
