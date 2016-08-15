@@ -9,7 +9,7 @@
 
 |Yi Shen         |      --<br />|  
 
-|Chao Wang     |   --<br />
+|Chao Wang     |  * Design ER diagram --<br /> * UI design and implementation --<br /> * functionality implementation --<br /> * Prototype design and development --<br /> * Integration testing and its code migration   --<br /> * Log bugs and provide fixes   --<br /> * Post release UI enhancement   --<br /> *  SQL check, trigger function development --<br />
               |        
         
 |Yuanwen Qin|  --<br />
