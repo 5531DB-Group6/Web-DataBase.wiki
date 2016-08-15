@@ -25,6 +25,6 @@ Welcome to the DataBaseDemo1 wiki!
 
 [[ENCS Sever|ENCS Sever]]
 
-[[Meeting Minutes|Meeting Minutes]]
+[[Meeting Minutes (Work Log)|Meeting memo and Work Log Index]]
 
 [[Details of Contributions|Details of Contributions]]
