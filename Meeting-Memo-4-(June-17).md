@@ -2,6 +2,9 @@
 |---|---|
 |Time|       2016-06-17, 14:30 --16:00  |
 |Place|      Webster Library Floor4th Big Table |
+|Members Present:|      Yiguo, Yuanwen, YI, Xingjian, Peiran, Chao |
+|Facilitator:|     Yuanwen and Chao|
+|Recorder:|      Peiran, Yi|
 |Schedule:<br>(Max5min/person)| 1 discussion project, <br> 2 discussion topic and tools, sever <br> 3 task discussion |
 |Prerequisite| 1 PHP <br> 2 HTML |
 |Task Distribute| 1: Front (Chao, Peiran): Tables, PHP  <br>2:Back (Qin, YiGuo): HTML, CSS, JS, Ajex(Yi, xingjina) <br>|
