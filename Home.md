@@ -21,13 +21,9 @@ Welcome to the DataBaseDemo1 wiki!
 
 [[List of Task Distribution| Selected Functions]]
 
-[[UI design| UI Design details]]
+[[UI design| UI design]]
 
-[[ENCS Sever|Details of Sever]]
-
-[[Initial Set of Use Case| Use Cases  ]]
-
-[[Interests and Skills for Task Allocation|task-allocation-matrix]]
+[[ENCS Sever|ENCS Sever]]
 
 [[Meeting Minutes|Meeting Minutes]]
 
