@@ -13,7 +13,7 @@ Welcome to the DataBaseDemo1 wiki!
 * Peiran Wang
 * Xingjian ZHANG
 
-[[Project Description| Project introduction]]
+[[Project Description| Project brief description]]
 
 [[PLEASE FILL Outline of the Strategy|  Outline of the Strategy    ]]
 
@@ -30,7 +30,5 @@ Welcome to the DataBaseDemo1 wiki!
 [[Interests and Skills for Task Allocation|task-allocation-matrix]]
 
 [[Meeting Minutes|Meeting Minutes]]
-
-
 
 [[Details of Contributions|Details of Contributions]]
