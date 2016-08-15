@@ -15,6 +15,6 @@
 |Yuanwen Qin|  --<br />
                 |         
         
-|Peiran Wang      |  --<br />|
+|Peiran Wang      |  --Team member,do project<br />--Design ER<br />--Do back end code,like sql query<br />--Some function such as send email,private message<br />--Make a backup project<br />--Do the installation guide<br />--Test project and get the overview of user interface<br />--Collect all the sql query in a profile<br />|
 
 |Xingjian Wang |  --<br />|
