@@ -13,7 +13,9 @@ Welcome to the DataBaseDemo1 wiki!
 * Peiran Wang (QA)
 * Xingjian ZHANG (File arranger)
 
-[[Group Rules| Group Rules]]
+[[Team Member joint Responsibilities| Team Member joint Responsibilities (Must Read)]]
+
+[[Team Member Responsibilities| Team Member Responsibilities]]
 
 [[Project Description| Project brief description]]
 
