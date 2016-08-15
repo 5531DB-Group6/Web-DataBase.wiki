@@ -15,7 +15,7 @@ Welcome to the DataBaseDemo1 wiki!
 
 [[Team Member joint Responsibilities| Team Member joint Responsibilities (Must Read)]]
 
-[[Contributions| Contributions]]
+[[Contributions| Role and Contributions]]
 
 [[Project Description| Project brief description]]
 
