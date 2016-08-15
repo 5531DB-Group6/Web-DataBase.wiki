@@ -7,12 +7,13 @@
 |----------------|-----------------|
 |Yiguo Sun    |    --Team leader, manage progress <br />-- Design E-R,and check 3NF<br />--Booking study room and send notice<br />--Design UI and finish coding for parts functions of POWON <br />--Testing function implementation and fix bugs <br />--Monitor the progress of projectFollowing the decision and draft plans and files<br />-- Define member roles and distribute tasks among team members<br />--Draft report with cooperating with all members <br />--Suggest and review the assignments and report |
 
-|Yi Shen         |      --<br />|  
+|Member Name     | Role and Contributions    |
+|----------------|-----------------|
+|Yi Shen         |  -- ER diagram design <br />-- database schemas and list of relational schemas <br />--modify relation   to comply with 3NF <br />-- User Interface design and coding <br />--  Prototype design and development <br />-- testing and feedback <br />--  update meeting minutes in github <br />|  
 
 |Member Name     | Role and Contributions    |
 |----------------|-----------------|
-|Chao Wang     |  -- Design ER diagram  <br />-- UI design and implementation <br />-- functionality implementation <br />-- Prototype design and development <br />-- Integration testing and its code migration   <br />-- Log bugs and provide fixes   <br />-- Post release UI enhancement  <br />--  SQL check, trigger function development <br /> --  Environment setup and configuration <br />
-              |        
+|Chao Wang     |  -- Design ER diagram  <br />-- UI design and implementation <br />-- functionality implementation <br />-- Prototype design and development <br />-- Integration testing and its code migration   <br />-- Log bugs and provide fixes   <br />-- Post release UI enhancement  <br />--  SQL check, trigger function development <br /> --  Environment setup and configuration <br />|        
         
 |Yuanwen Qin|  --<br />
                 |         
