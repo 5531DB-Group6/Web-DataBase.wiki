@@ -27,7 +27,7 @@ Welcome to the DataBaseDemo1 wiki!
 
 Reference or Reading <br>
 [[PHP|PHP Introduction]]
-[[HTML|PHP Introduction]]
-[[Laravel|PHP Introduction]]
+[[HTML|HTML Introduction]]
+[[Laravel|Laravel Introduction]]
 [[ Bootstrap| Bootstrap Introduction]]
 [[WAMP|WAMP Introduction]]
