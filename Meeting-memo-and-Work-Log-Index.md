@@ -1,4 +1,4 @@
-|Work Log Index |  Topic|Link  |
+|Work Log Index |  Main Topic (not limited)|Link  |
 |---|-----|----|
 |1st|  Tools Decision:WAMP and lecture review  |[[Meeting1|Meeting Memo 1 May17]]   |
 |2nd|  Tools Decision/Project description <br>URL link sare|[[Meeting2|Meeting Memo 2(May.27)]]  |
