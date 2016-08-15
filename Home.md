@@ -13,6 +13,7 @@ Welcome to the DataBaseDemo1 wiki!
 * Peiran Wang
 * Xingjian ZHANG
 
+[[Group Rules| Group Rules]]
 [[Project Description| Project brief description]]
 
 [[Weekly Minutes|Weekly Schedule]]
