@@ -6,12 +6,12 @@ Welcome to the DataBaseDemo1 wiki!
 #### Lab website:http://confsys1.encs.concordia.ca/comp5531labs/
 ##### Group 6
 #### Team members names
-* Yuanwen Qi
-* Yi Shen
-* Yiguo Sun
-* Chao Wang
-* Peiran Wang
-* Xingjian ZHANG
+* Yuanwen Qi (Coding Assitant)
+* Yi Shen (Testing and meeting arrager)
+* Yiguo Sun (Team Leader)
+* Chao Wang (Coding Assitant)
+* Peiran Wang (QA)
+* Xingjian ZHANG (File arranger)
 
 [[Group Rules| Group Rules]]
 
