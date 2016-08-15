@@ -15,11 +15,7 @@ Welcome to the DataBaseDemo1 wiki!
 
 [[Project Description| Project brief description]]
 
-[[PLEASE FILL Outline of the Strategy|  Outline of the Strategy    ]]
-
 [[Weekly Minutes|Weekly Schedule]]
-
-[[List of Task Distribution| Selected Functions]]
 
 [[UI design| UI design]]
 
@@ -28,3 +24,10 @@ Welcome to the DataBaseDemo1 wiki!
 [[Meeting Minutes (Work Log)|Meeting memo and Work Log Index]]
 
 [[Details of Contributions|Details of Contributions]]
+
+Reference or Reading
+[[PHP|PHP Introduction]]
+[[HTML|PHP Introduction]]
+[[Laravel|PHP Introduction]]
+[[ Bootstrap| Bootstrap Introduction]]
+[[WAMP|WAMP Introduction]]
