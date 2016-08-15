@@ -27,11 +27,14 @@ Welcome to the DataBaseDemo1 wiki!
 
 [[Meeting Minutes (Work Log)|Meeting memo and Work Log Index]]
 
-[[Details of Contributions|Details of Contributions]]
 
-Reference or Reading <br>
+####Reference or Reading <br>
 [[PHP|PHP Introduction]]
+
 [[HTML|HTML Introduction]]
+
 [[Laravel|Laravel Introduction]]
+
 [[ Bootstrap| Bootstrap Introduction]]
+
 [[WAMP|WAMP Introduction]]
