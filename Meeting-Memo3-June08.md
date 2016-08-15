@@ -10,3 +10,7 @@
 |Task for Jian：| Tasks:<br> 1:List main points of The Porject and Project Description of Main Project, Page1:<br> 2:<br> <br>| | 
 |Next Meeting：|Lib 518, 18:00 PM --- 21:00 PM, <br>| | 
 |Next Meeting Schedule：| 1:Discuss/Review Assignments <br> 2: <br> <br>| | 
+
+|Project design：| 1:POWON social network <br> 2: Refreced by BBS forum and Facebook <br> 3 Design E-R and design different funtions<br> 4 know funcitons related tables and relation 5 Then know homepage and requiemnts| | 
+ |rational explanations：| 1:Discuss/Review Assignments <br> 2: <br> <br>| | 
+
