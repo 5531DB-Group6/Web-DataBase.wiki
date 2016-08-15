@@ -17,7 +17,7 @@
     
 |Member Name     | Role and Contributions    |
 |----------------|-----------------|        
-|Yuanwen Qin     |  -- ER diagram Design <br />-- User Interface design and coding <br />-- functionality implementation <br />-- Prototype design and implementation <br />-- Code Integration and testing   <br />-- Code Debug and modification   <br />-- Post release implmentation enhancement  <br />--  SQL check, trigger function development <br /> --  Environment setup and configuration <br />|
+|Yuanwen Qin     |  -- ER diagram Design <br />-- User Interface design and coding <br />-- functionality implementation <br />-- Prototype design and implementation <br />-- Code Integration and testing   <br />-- Code Debug and modification   <br />-- Post release implmentation enhancement  <br />--  SQL check, trigger function development <br /> -- public server installation <br />-- public server testing and fixing <br />--  Environment setup and configuration <br />|
                         
 
 |Member Name     | Role and Contributions    |
